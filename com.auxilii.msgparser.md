@@ -7,4 +7,4 @@ GitHub 上の公式リポジトリは おそらく [TheConfusedCat/msgparser](ht
 READMEではこのプロジェクトはもはやメンテされておらず、以下のライブラリに引き継がれている旨が明記されています：
   NOTE: this project is no longer maintained and superseded by https://github.com/bbottema/outlook-message-parser
 
-ただアーカイブされたプロジェクトや、継承した `outlook-message-parser` は クラス名/インタフェース名が若干異なっていますので、バイナリ互換はありません。
+ただアーカイブされたプロジェクトや、継承した `outlook-message-parser` は クラス名/インタフェース名/パッケージ構成が若干異なっていますので、バイナリ互換はありません。
