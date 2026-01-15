@@ -8,3 +8,5 @@ READMEではこのプロジェクトはもはやメンテされておらず、�
   NOTE: this project is no longer maintained and superseded by https://github.com/bbottema/outlook-message-parser
 
 ただアーカイブされたプロジェクトや、継承した `outlook-message-parser` は クラス名/インタフェース名/パッケージ構成が若干異なっていますので、バイナリ互換はありません。
+
+こちらのリポジトリのコードの[API リファレンス](https://iwaowatanabe.github.io/MsgViewer/)マニュアルも生成しました。
